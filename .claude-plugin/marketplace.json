@@ -1,0 +1,17 @@
+{
+  "name": "craftskills",
+  "owner": {
+    "name": "fabrianivan"
+  },
+  "description": "Engineering workflow skills for coding agents.",
+  "plugins": [
+    {
+      "name": "craftskills",
+      "source": "./",
+      "description": "Ten engineering workflow skills, two review subagents and a git safety hook for coding agents.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "workflow"
+    }
+  ]
+}

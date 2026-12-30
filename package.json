@@ -1,0 +1,20 @@
+{
+  "name": "craftskills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Engineering workflow skills for coding agents.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fabrianivan/craftskills.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "catalog": "node scripts/build-catalog.js",
+    "test": "node --test",
+    "check": "node scripts/validate.js && node --test"
+  }
+}

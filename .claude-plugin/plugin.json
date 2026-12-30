@@ -1,0 +1,22 @@
+{
+  "name": "craftskills",
+  "version": "0.1.0",
+  "description": "Engineering workflow skills for coding agents: plan a change, work test-first, debug to the root cause, fix CI, refactor safely, review a diff, verify before saying done, commit well, open a pull request and add dependencies with care.",
+  "author": {
+    "name": "fabrianivan",
+    "url": "https://github.com/fabrianivan"
+  },
+  "homepage": "https://github.com/fabrianivan/craftskills",
+  "repository": "https://github.com/fabrianivan/craftskills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "workflow",
+    "testing",
+    "debugging",
+    "code-review",
+    "git",
+    "pull-requests"
+  ]
+}
